@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>澄語肌膚工作室｜臉部保養與身體舒緩</title>
+  <meta name="description" content="澄語肌膚工作室採一對一預約制。從一段對話開始，依照膚況與喜好安排臉部保養或身體舒緩。此為網站範例作品，內容皆為虛構。">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400&amp;family=Noto+Serif+TC:wght@500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand">
+      <svg width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="澄語的線描蓮花標誌">
+        <g id="lotus" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M24 38C12 29 16 16 24 5c8 11 12 24 0 33Z"/>
+          <path d="M24 38C12 38 6 28 6 15c9 2 15 9 18 23Zm0 0c12 0 18-10 18-23-9 2-15 9-18 23Z"/>
+          <path d="M24 38c-7 3-15 1-22-6 6-2 11-1 16 2m6 4c7 3 15 1 22-6-6-2-11-1-16 2M18 43q6 2 12 0"/>
+        </g>
+      </svg>
+      澄語肌膚工作室
+    </div>
+    <button type="button" class="toggle" aria-label="主選單" aria-controls="nav" aria-expanded="false"></button>
+    <nav id="nav" aria-label="主導覽">
+      <a href="#philosophy">理念</a>
+      <a href="#treatments">療程</a>
+      <a href="#steps">流程</a>
+      <a class="reserve" href="#booking">預約<span class="arrow" aria-hidden="true"></span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="intro">
+        <h1>慢一點，<br>讓皮膚自己說話</h1>
+        <p>在一對一的臉部保養與身體舒緩中，<br>為自己留一段安靜的時間。</p>
+        <a class="button" href="#booking">預約療程<span class="arrow" aria-hidden="true"></span></a>
+      </div>
+      <svg class="portrait" viewBox="0 0 550 590" role="img" aria-label="拱形窗下的保養品靜物插畫，晨光落在精華液、乳霜和淡粉色花朵上">
+        <defs>
+          <clipPath id="arch"><path d="M58 551V250a214 214 0 0 1 428 0v301Z"/></clipPath>
+          <linearGradient id="blush" x2=".8" y2="1">
+            <stop stop-color="#E9CFCB"/><stop offset=".5" stop-color="#f7e4e2"/><stop offset="1" stop-color="#d5afae"/>
+          </linearGradient>
+          <linearGradient id="glass">
+            <stop stop-color="#c28d91"/><stop offset=".07" stop-color="#f0c8c7"/>
+            <stop offset=".18" stop-color="#ffefed"/><stop offset=".38" stop-color="#f5d6d5"/>
+            <stop offset=".81" stop-color="#d6a5a7"/><stop offset=".96" stop-color="#bd868b"/>
+            <stop offset="1" stop-color="#ebc0bf"/>
+          </linearGradient>
+          <linearGradient id="porcelain">
+            <stop stop-color="#ebdada"/><stop offset=".22" stop-color="#fffefd"/>
+            <stop offset=".55" stop-color="#fff9f8"/><stop offset=".9" stop-color="#e2c9c9"/><stop offset="1" stop-color="#f3e4e3"/>
+          </linearGradient>
+          <linearGradient id="metal">
+            <stop stop-color="#905e65"/><stop offset=".06" stop-color="#e5baba"/>
+            <stop offset=".18" stop-color="#ffedeb"/><stop offset=".32" stop-color="#d5a6a5"/>
+            <stop offset=".52" stop-color="#ffe5e1"/><stop offset=".78" stop-color="#aa7276"/>
+            <stop offset=".91" stop-color="#ce9296"/><stop offset="1" stop-color="#915e65"/>
+          </linearGradient>
+          <linearGradient id="petal" x1=".5" x2=".4" y2="1">
+            <stop stop-color="#fffafa"/><stop offset=".49" stop-color="#f7d9dd"/>
+            <stop offset="1" stop-color="#cf858e"/>
+          </linearGradient>
+          <filter id="soft" x="-.5" y="-.5" width="2" height="2" filterUnits="objectBoundingBox">
+            <feGaussianBlur stdDeviation="6"/>
+          </filter>
+          <g id="leaf">
+            <path fill="#A8B5A0" d="M0 0Q-25-21-4-68Q21-22 0 0Z"/>
+            <path fill="#788a78" opacity=".36" d="M0 0Q5-28-4-68Q21-22 0 0Z"/>
+            <path d="M0 3Q1-27-3-54" fill="none" stroke="#71816b" stroke-width=".8"/>
+          </g>
+          <g id="sprig">
+            <path d="M0 0Q48-63 34-180M30-69l33-38M30-76L13-124M37-134l20-29" stroke="#819176" stroke-width="1.5" fill="none"/>
+            <use href="#leaf" transform="translate(16 -31) rotate(-28) scale(.92)"/>
+            <use href="#leaf" transform="translate(18 -35) rotate(70)"/>
+            <use href="#leaf" transform="translate(48 -90) rotate(56) scale(.86)"/>
+            <use href="#leaf" transform="translate(23 -97) rotate(-33) scale(.8)"/>
+            <use href="#leaf" transform="translate(36 -121) rotate(-13) scale(.77)"/>
+            <use href="#leaf" transform="translate(47 -150) rotate(42) scale(.65)"/>
+            <path d="M34-175q-25-15-4-44 22 21 4 44" fill="url(#petal)"/>
+            <path d="M34-175q-13-3-14-25l14 20 11-22q1 20-11 27" fill="#A8B5A0"/>
+          </g>
+          <g id="lobe">
+            <path d="M0 1C-12-18-47-56-25-83Q-14-94-3-87Q13-97 24-80C42-57 15-18 0 1Z" fill="url(#petal)" stroke="#e7babe" stroke-width=".65"/>
+            <path d="M0-5Q-4-49-22-76M1-4Q4-46 18-75M3-8Q20-42 26-61M-2-7Q-21-43-27-60" stroke="#c77a83" stroke-opacity=".32" fill="none"/>
+          </g>
+          <g id="bloom">
+            <use href="#lobe" transform="rotate(10) scale(1)"/>
+            <use href="#lobe" transform="rotate(55) scale(0.91)"/>
+            <use href="#lobe" transform="rotate(100) scale(1.04)"/>
+            <use href="#lobe" transform="rotate(145) scale(0.86)"/>
+            <use href="#lobe" transform="rotate(190) scale(0.93)"/>
+            <use href="#lobe" transform="rotate(235) scale(1.02)"/>
+            <use href="#lobe" transform="rotate(280) scale(0.95)"/>
+            <use href="#lobe" transform="rotate(325) scale(0.9)"/>
+            <use href="#lobe" transform="rotate(37) scale(.74 .62)"/>
+            <use href="#lobe" transform="rotate(109) scale(.74 .62)"/>
+            <use href="#lobe" transform="rotate(181) scale(.74 .62)"/>
+            <use href="#lobe" transform="rotate(253) scale(.74 .62)"/>
+            <use href="#lobe" transform="rotate(325) scale(.74 .62)"/>
+            <g fill="#976468" stroke="#b88184" stroke-width="1">
+              <circle r="10"/>
+              <g transform="rotate(0)"><path d="M0 0V-21M0 0l8-14"/><circle cy="-21" r="2"/><circle cx="8" cy="-14" r="2"/></g>
+              <g transform="rotate(60)"><path d="M0 0V-21M0 0l8-14"/><circle cy="-21" r="2"/><circle cx="8" cy="-14" r="2"/></g>
+              <g transform="rotate(120)"><path d="M0 0V-21M0 0l8-14"/><circle cy="-21" r="2"/><circle cx="8" cy="-14" r="2"/></g>
+              <g transform="rotate(180)"><path d="M0 0V-21M0 0l8-14"/><circle cy="-21" r="2"/><circle cx="8" cy="-14" r="2"/></g>
+              <g transform="rotate(240)"><path d="M0 0V-21M0 0l8-14"/><circle cy="-21" r="2"/><circle cx="8" cy="-14" r="2"/></g>
+              <g transform="rotate(300)"><path d="M0 0V-21M0 0l8-14"/><circle cy="-21" r="2"/><circle cx="8" cy="-14" r="2"/></g>
+            </g>
+          </g>
+        </defs>
+        <!-- 拱窗、斜照的晨光與花影 -->
+        <path d="M72 535V232a214 214 0 0 1 428 0v303Z" fill="none" stroke="#b4878c" stroke-width="1.2"/>
+        <g clip-path="url(#arch)">
+          <path fill="url(#blush)" d="M58 36h428v515H58Z"/>
+          <circle cx="172" cy="191" r="97" fill="#fff8f6" opacity=".72"/>
+          <path fill="#fff" opacity=".24" d="M-20 267 281-8h93L10 340Zm0 120L405-8h36L0 424Z"/>
+          <g filter="url(#soft)" opacity=".2">
+            <use href="#sprig" transform="translate(507 405) rotate(-50) scale(2.1)"/>
+            <use href="#sprig" transform="translate(7 437) rotate(6) scale(1.1)"/>
+          </g>
+          <path d="M44 453h470v144H44Z" fill="#ecd1d1"/>
+          <path d="M78 445h410v123H78Z" fill="url(#porcelain)"/>
+          <ellipse cx="283" cy="445" rx="205" ry="35" fill="#fff8f8"/>
+          <ellipse cx="312" cy="446" rx="153" ry="17" fill="#8c535b" opacity=".31" filter="url(#soft)"/>
+        </g>
+        <use href="#sprig" transform="translate(373 452) rotate(20) scale(1.34)"/>
+        <use href="#sprig" transform="translate(378 428) rotate(-8) scale(1.13)"/>
+        <!-- 霧面玻璃滴管瓶 -->
+        <g transform="translate(236 443)">
+          <path d="M-16-228v-46a16 16 0 0 1 32 0v46Z" fill="url(#porcelain)" stroke="#e6c9c8"/>
+          <rect x="-36" y="-198" width="72" height="26" fill="url(#glass)"/>
+          <path d="M-58-149Q-58-169-33-177H33Q58-169 58-149V-10Q58 2 46 2H-46Q-58 2-58-10Z" fill="url(#glass)" stroke="#d19b9e"/>
+          <path d="M-52-148Q-51-164-32-171H30" fill="none" stroke="white" stroke-width="3" opacity=".53"/>
+          <path d="M-48-13Q0-8 49-13" stroke="#ffedea" stroke-width="4" opacity=".63" fill="none"/>
+          <rect x="-39" y="-234" width="78" height="45" rx="4" fill="url(#metal)"/>
+          <path d="M-39-192H39M-39-230H39" stroke="#fff6f5" opacity=".8"/>
+          <use href="#lotus" transform="translate(-19 -127) scale(.8)"/>
+          <text y="-63" text-anchor="middle" letter-spacing="4" x="2">澄語</text>
+        </g>
+        <!-- 乳霜罐與前景花朵 -->
+        <ellipse cx="360" cy="474" rx="96" ry="12" fill="#87575b" opacity=".25" filter="url(#soft)"/>
+        <g transform="translate(361 474)">
+          <rect x="-81" y="-95" width="162" height="94" rx="17" fill="url(#porcelain)" stroke="#e9cbcc"/>
+          <rect x="-79" y="-111" width="158" height="29" rx="5" fill="url(#metal)"/>
+          <ellipse cy="-109" rx="78" ry="5" fill="#f6dcdb"/>
+          <path d="M-76-86H76" stroke="#fff3f0"/>
+          <use href="#lotus" transform="translate(-18 -62) scale(.75)"/>
+        </g>
+        <use href="#leaf" transform="translate(112 461) rotate(-40) scale(1.7)"/>
+        <use href="#leaf" transform="translate(112 461) rotate(-70) scale(1.55)"/>
+        <use href="#leaf" transform="translate(112 461) rotate(116) scale(1.85)"/>
+        <use href="#leaf" transform="translate(112 461) rotate(148) scale(1.45)"/>
+        <use href="#bloom" transform="translate(114 462) rotate(-15) scale(.94 .79)"/>
+        <use href="#bloom" transform="translate(52 508) rotate(26) scale(.44 .39)"/>
+        <use href="#lobe" transform="translate(240 499) rotate(96) scale(.32 .53)"/>
+        <use href="#lobe" transform="translate(230 494) rotate(60) scale(.23 .34)"/>
+      </svg>
+    </section>
+
+    <section id="philosophy" class="story">
+      <div class="narrow">
+        <h2>我們的理念</h2>
+        <p>有時候，保養可以再簡單一點。來到澄語，先坐下來，聊聊最近的作息，還有肌膚在換季時的小變化。</p>
+        <p>每次只接待一位客人。從毛巾的溫度到雙手的力道，都可以照你的喜好調整。想安靜地睡一會兒，也很好。</p>
+        <svg class="spray" role="img" aria-label="一枝細葉與粉色花苞的植物插畫" viewBox="0 0 200 140">
+          <use href="#sprig" transform="translate(8 136) rotate(44) scale(.96)"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="treatments" class="wrap treatments">
+      <h2>療程菜單</h2>
+      <div class="menus">
+        <div>
+          <h3>臉部保養</h3>
+          <ul>
+            <li>晨露保濕<small>60 分鐘</small><span>NT$ 1,680</span></li>
+            <li>柔光細緻保養<small>75 分鐘</small><span>NT$ 2,080</span></li>
+            <li>花語深層滋養<small>90 分鐘</small><span>NT$ 2,480</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>身體舒緩</h3>
+          <ul>
+            <li>肩頸放鬆<small>30 分鐘</small><span>NT$ 880</span></li>
+            <li>背部暖敷舒緩<small>50 分鐘</small><span>NT$ 1,380</span></li>
+            <li>全身芳香舒緩<small>90 分鐘</small><span>NT$ 2,280</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="steps" class="ritual">
+      <div class="narrow">
+        <svg class="still" viewBox="0 0 440 440" role="img" aria-label="圓形插畫，柔軟的摺疊毛巾旁放著盛有花瓣的白瓷碗">
+          <clipPath id="round"><circle cx="220" cy="220" r="196"/></clipPath>
+          <circle cx="208" cy="216" r="201" stroke="#b4878c" fill="none"/>
+          <g clip-path="url(#round)">
+            <circle cx="220" cy="220" r="196" fill="url(#blush)"/>
+            <path d="M0 290H440V440H0Z" fill="#fff5f4"/>
+            <circle cx="135" cy="112" r="95" fill="#fff" opacity=".38"/>
+            <use href="#sprig" transform="translate(276 274) rotate(14) scale(1.06)"/>
+            <ellipse cx="185" cy="308" rx="151" ry="20" fill="#734757" opacity=".22" filter="url(#soft)"/>
+            <g id="towel">
+              <rect x="48" y="245" width="231" height="60" rx="26" fill="url(#porcelain)"/>
+              <path d="M245 292H88q-21 0-21-16t21-16h158" stroke="#ddc3c5" fill="none" stroke-width="2"/>
+              <path d="M112 245v60m6-60v60" stroke="#e9cfcb" stroke-width="3"/>
+            </g>
+            <use href="#towel" x="13" y="-59"/>
+            <ellipse cx="287" cy="344" rx="91" ry="11" fill="#734757" opacity=".21" filter="url(#soft)"/>
+            <path d="M186 258Q195 353 286 346Q377 350 386 258Z" fill="url(#porcelain)"/>
+            <ellipse cx="286" cy="258" rx="100" ry="21" stroke="#fff" stroke-width="4" fill="#ca9da0"/>
+            <ellipse cx="286" cy="262" rx="90" ry="15" fill="#f4dedd"/>
+            <use href="#bloom" transform="translate(270 256) scale(.44 .2)"/>
+            <use href="#lobe" transform="translate(310 262) rotate(83) scale(.18 .35)"/>
+            <use href="#lobe" transform="translate(131 339) rotate(110) scale(.34 .51)"/>
+          </g>
+          <use href="#bloom" transform="translate(112 307) rotate(16) scale(.62 .55)"/>
+        </svg>
+        <div>
+          <h2>預約流程</h2>
+          <ol>
+            <li><h3>諮詢</h3><p>告訴我們方便的時段和想體驗的項目，一起選出合適的療程。</p></li>
+            <li><h3>皮膚檢測</h3><p>到店後先觀察膚況，聊聊平常的保養習慣與偏好。</p></li>
+            <li><h3>療程</h3><p>確認用品與步驟後再開始。過程中想調整力道或休息，隨時告訴我們。</p></li>
+            <li><h3>居家保養建議</h3><p>從手邊已有的保養品開始，整理一套回家也容易跟著做的步驟。</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes narrow">
+      <h2>來訪前的小提醒</h2>
+      <ul>
+        <li>若正在孕期，預約時請先告知，方便討論合適的服務與姿勢。</li>
+        <li>肌膚容易敏感，或有需要避開的成分，請在諮詢時提醒我們。</li>
+        <li>近期若接受過手術或其他皮膚療程，請先向原照護人員確認適合的預約時間。</li>
+        <li>當天若有肌膚不適，歡迎提前聯絡我們另約時間。</li>
+        <li>如需改期或取消，請在前一天告知，好讓我們重新安排時段。</li>
+      </ul>
+    </section>
+
+    <section id="booking" class="booking">
+      <div class="narrow">
+        <h2>預約一段自己的時間</h2>
+        <button class="button" type="button" id="line">LINE 預約<span class="arrow" aria-hidden="true"></span></button>
+        <p id="message" role="status"></p>
+        <div class="contact">
+          <address>
+            <a href="tel:0000000000"><span>電話</span>0000-000-000</a>
+            <a href="mailto:hello@chengyu.example"><span>Email</span>hello@chengyu.example</a>
+          </address>
+          <table>
+            <caption>營業時間</caption>
+            <tbody>
+              <tr><th scope="row">週二至週五</th><td>11:00–20:00</td></tr>
+              <tr><th scope="row">週六、週日</th><td>10:00–18:00</td></tr>
+              <tr><th scope="row">週一</th><td>公休</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>此為網站範例作品，內容皆為虛構</footer>
+</body>
+</html>

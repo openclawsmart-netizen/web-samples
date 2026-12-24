@@ -1,0 +1,219 @@
+:root {
+  --mist: #faf7f5;
+  --berry: #4a3236;
+  --pink: #e9cfcb;
+  --sage: #a8b5a0;
+  --wash: #f6eae9;
+  --rule: #ba9397;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--berry);
+  background: var(--mist);
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-weight: 400;
+  letter-spacing: .06em;
+  line-height: 1.95;
+}
+h1, h2, h3, .brand, .portrait text, caption {
+  font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  font-weight: 500;
+}
+h1, h2, h3, p, ol, ul { margin: 0; }
+h2 { font-size: clamp(28px, 2.75vw, 40px); letter-spacing: .12em; }
+h3, caption { font-size: clamp(20px, 1.8vw, 26px); letter-spacing: .1em; }
+ol, ul { padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; letter-spacing: inherit; color: inherit; cursor: pointer; }
+a, button { min-height: 46px; display: inline-flex; align-items: center; }
+:focus-visible { outline: 2px solid var(--berry); outline-offset: 5px; }
+svg { display: block; }
+.wrap { width: min(85%, 1160px); margin-inline: auto; }
+.narrow { width: min(82%, 960px); margin-inline: auto; }
+.story, .treatments, .ritual, .notes, .booking { padding-block: clamp(76px, 7.6vw, 116px); }
+
+/* 頁首與預約入口 */
+header, nav, .brand { display: flex; align-items: center; }
+header { min-height: 100px; justify-content: space-between; }
+.brand { gap: 12px; font-size: clamp(21px, 1.85vw, 28px); letter-spacing: .12em; }
+nav { gap: clamp(28px, 3.8vw, 64px); }
+nav a { letter-spacing: .16em; }
+nav a:not(.reserve):hover, address a:hover { text-decoration: underline; text-underline-offset: 7px; }
+.toggle { display: none; }
+.reserve, .button {
+  border-radius: 40px;
+  justify-content: center;
+  border: 1px solid var(--berry);
+  gap: 18px;
+}
+.reserve { padding-inline: 24px; }
+.button { min-height: 56px; padding: 8px 32px; background: var(--berry); color: var(--mist); letter-spacing: .14em; gap: 26px; }
+.button:hover, .reserve:hover { color: var(--berry); background: var(--pink); }
+.arrow { position: relative; width: 30px; height: 1px; background: currentColor; }
+.arrow::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  position: absolute;
+  right: 0;
+  top: -4px;
+  border-top: 1px solid;
+  border-right: 1px solid;
+  transform: rotate(45deg);
+}
+.reserve .arrow { width: 17px; transform: rotate(-45deg); }
+
+/* 拱形花窗 */
+.hero {
+  display: grid;
+  grid-template-columns: 49% 51%;
+  align-items: center;
+  padding-block: 18px 62px;
+}
+.intro { padding-left: 3%; }
+h1 {
+  font-size: clamp(36px, 4.72vw, 68px);
+  line-height: 1.9;
+  letter-spacing: .075em;
+}
+.intro p { margin-block: 21px 35px; font-size: clamp(16px, 1.36vw, 19px); line-height: 2.12; }
+.portrait, .still { width: -webkit-fill-available; width: stretch; height: auto; }
+.portrait text { font-size: 17px; fill: currentColor; }
+
+/* 兩段對話 */
+.story, .ritual { background: var(--wash); }
+.story p, .ritual p, .notes li { text-wrap: balance; }
+.story .narrow { position: relative; }
+.story h2 { margin-bottom: 24px; }
+.story p { width: 51%; font-size: clamp(16px, 1.35vw, 19px); line-height: 2.16; }
+.story p + p { margin: 14px 0 0 auto; }
+.spray { position: absolute; right: 10%; top: -18px; width: 22%; }
+
+/* 價目表 */
+.treatments h2, .notes h2 { text-align: center; margin-bottom: 46px; }
+.menus { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8%; }
+.menus h3 { padding-bottom: 14px; border-bottom: 1px solid var(--pink); margin-bottom: 12px; }
+.menus li { display: flex; align-items: baseline; gap: 12px; padding-block: 13px; }
+.menus li::after { content: ""; flex: 1; border-bottom: 1px dashed var(--rule); align-self: center; }
+.menus span { order: 1; font-variant-numeric: tabular-nums; letter-spacing: .03em; }
+.menus small { font-size: 14px; letter-spacing: .02em; }
+
+/* 療程動線 */
+.ritual .narrow { display: grid; grid-template-columns: 43% 47%; gap: 10%; align-items: center; }
+.ritual h2 { margin-bottom: 28px; }
+.ritual li { position: relative; padding-left: 36px; }
+.ritual li:not(:last-child) { padding-bottom: 22px; }
+.ritual li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 22px;
+  bottom: -22px;
+  border-left: 1px solid var(--sage);
+}
+.ritual li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 15px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--sage);
+}
+.notes ul { max-width: 720px; margin-inline: auto; }
+.notes li { position: relative; padding-left: 28px; }
+.notes li + li { margin-top: 16px; }
+.notes li::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 0;
+  width: 12px;
+  height: 8px;
+  border-radius: 10px 0;
+  background: var(--sage);
+  transform: rotate(-24deg);
+}
+
+/* 預約資訊 */
+.booking { text-align: center; background: var(--pink); }
+.booking .button { margin-top: 22px; }
+.booking .button:hover { background: var(--mist); }
+#message:not(:empty) { margin-top: 16px; }
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  text-align: left;
+  margin-top: 48px;
+  padding-top: 36px;
+  border-top: 1px solid var(--rule);
+}
+address { display: grid; font-style: normal; }
+address span { width: 70px; }
+table { border-collapse: collapse; width: 36%; font-variant-numeric: tabular-nums; }
+caption { text-align: left; margin-bottom: 8px; }
+th { font-weight: 400; }
+td { text-align: right; }
+footer { text-align: center; font-size: 14px; padding: 28px 12px; }
+
+@media (max-width: 980px) {
+  .wrap, .narrow { width: 90%; }
+  header { min-height: 84px; }
+  .brand { gap: 8px; }
+  .brand svg { width: 40px; }
+  .intro { padding-left: 0; }
+  .intro p { margin-block: 12px 24px; }
+  .hero { padding-block: 28px 48px; }
+  .story p { width: 56%; }
+  .menus { gap: 5%; }
+  .menus li { gap: 8px; font-size: 15px; letter-spacing: .02em; }
+  .ritual .narrow { grid-template-columns: 40% 54%; gap: 6%; }
+  table { width: 40%; }
+}
+@media (max-width: 719px) {
+  .wrap, .narrow { width: auto; margin-inline: 22px; }
+  header { display: grid; grid-template-columns: 1fr auto; min-height: 74px; }
+  .brand { font-size: 19px; min-height: 74px; letter-spacing: .08em; }
+  .brand svg { width: 36px; }
+  .toggle {
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    gap: 7px;
+    width: 46px;
+    border: none;
+    background: transparent;
+  }
+  .toggle::before, .toggle::after { content: ""; width: 25px; height: 1px; background: currentColor; }
+  .toggle[aria-expanded=true]::before { transform: translateY(4px) rotate(45deg); }
+  .toggle[aria-expanded=true]::after { transform: translateY(-4px) rotate(-45deg); }
+  nav { display: none; grid-column: 1 / -1; gap: 4px; padding-bottom: 20px; }
+  .toggle[aria-expanded=true] + nav { display: grid; }
+  nav a { justify-content: center; }
+  .hero, .menus, .ritual .narrow { grid-template-columns: 1fr; }
+  .hero { padding-block: 24px 32px; gap: 22px; }
+  h1 { font-size: clamp(33px, 10vw, 49px); }
+  h2 { font-size: clamp(24px, 6.8vw, 30px); letter-spacing: .08em; }
+  .intro p { font-size: 15px; }
+  .button { min-height: 50px; padding-inline: 26px; }
+  .portrait { max-width: 410px; justify-self: center; }
+  .story, .treatments, .ritual, .notes, .booking { padding-block: 58px; }
+  .story p { width: 88%; }
+  .story p + p { margin-top: 28px; }
+  .spray { width: 27%; top: -23px; right: 0; }
+  .treatments h2, .notes h2 { margin-bottom: 30px; }
+  .menus { gap: 36px; }
+  .menus li { gap: 6px; font-size: 14px; }
+  .menus small { font-size: 13px; }
+  .ritual .narrow { gap: 24px; }
+  .ritual h2 { text-align: center; }
+  .still { width: 70%; max-width: 280px; justify-self: center; }
+  .ritual li { padding-left: 30px; }
+  .contact { display: grid; gap: 26px; justify-content: stretch; margin-top: 34px; padding-top: 24px; }
+  address { font-size: 15px; letter-spacing: .03em; }
+  address span { width: 60px; }
+  table { width: auto; }
+}
