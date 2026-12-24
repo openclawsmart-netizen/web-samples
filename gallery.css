@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap");
+
+:root {
+  --paper: #F7F7F5;
+  --ink: #231F1C;
+  --gray: #5A5651;
+  --edge: max(5vw, (100vw - 1440px) / 2);
+  color: var(--ink);
+  background: var(--paper);
+  font: 400 16px/1.6 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, p, ol { margin: 0; }
+ol { list-style: none; padding: 0; }
+h1, h2, strong, .action { font-weight: 700; }
+h1, h2 { line-height: 1.3; }
+header, .grid, section, footer { padding-inline: var(--edge); }
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-block: 56px;
+}
+h1 { font-size: clamp(42px, 4.6vw, 72px); letter-spacing: .025em; }
+header p { color: var(--gray); margin-top: 12px; font-size: 19px; letter-spacing: .04em; }
+.pages { width: clamp(124px, 13vw, 192px); }
+
+.grid {
+  display: grid;
+  grid-template-columns: 4% 25% 12% 1fr 11% 104px;
+  align-items: center;
+  column-gap: 1.6%;
+}
+.head { padding-bottom: 14px; font-size: 14px; color: var(--gray); letter-spacing: .08em; }
+ol { border-block: 1px solid var(--ink); }
+li + li { border-top: 1px solid var(--gray); }
+a {
+  color: var(--ink);
+  background: var(--paper);
+  text-decoration: none;
+  padding-block: 23px;
+  min-height: 44px;
+  transition: none;
+}
+.number, .description { color: var(--gray); }
+.number { font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+.industry { font-size: 18px; text-wrap: balance; }
+.industry span { white-space: nowrap; }
+.site strong { font-size: 17px; }
+.description { display: block; margin-top: 4px; font-size: 15px; text-wrap: pretty; }
+.palette { display: flex; gap: 3px; }
+.palette i { width: min(1.65vw, 24px); aspect-ratio: 1; }
+.palette i:first-child, .palette i:last-child { outline: 1px solid var(--gray); outline-offset: -1px; }
+.action { display: flex; align-items: center; justify-self: end; gap: 12px; }
+.action::after {
+  content: "";
+  width: 18px;
+  height: 14px;
+  background: currentColor;
+  clip-path: polygon(0 44%, 82% 44%, 54% 10%, 61% 0, 100% 50%, 61% 100%, 54% 90%, 82% 56%, 0 56%);
+}
+a:is(:hover, :active, :focus-visible) {
+  color: var(--paper);
+  background: var(--ink);
+}
+a:is(:hover, :active, :focus-visible) :is(.number, .description) { color: inherit; }
+a:focus-visible { outline: 2px solid var(--paper); outline-offset: -5px; }
+
+section { display: grid; grid-template-columns: 32.2% 1fr; padding-block: 56px; }
+h2 { font-size: 26px; }
+section p { max-width: 42em; line-height: 2; text-wrap: pretty; }
+footer { border-top: 1px solid var(--gray); padding-block: 26px; color: var(--gray); font-size: 14px; }
+
+@media (max-width: 1099px) {
+  :root { --edge: 4vw; }
+  header { padding-block: 44px; }
+  .head { display: none; }
+  a.grid {
+    grid-template-columns: 32px 1fr 1.2fr 102px;
+    grid-template-areas: "num industry site colors" "num style site action";
+    gap: 6px 16px;
+  }
+  .number { grid-area: num; align-self: start; }
+  .industry { grid-area: industry; align-self: end; font-size: 17px; }
+  .style { grid-area: style; align-self: start; color: var(--gray); font-size: 15px; }
+  a:is(:hover, :active, :focus-visible) .style { color: inherit; }
+  .site { grid-area: site; }
+  .palette { grid-area: colors; justify-self: end; }
+  .palette i { width: 18px; }
+  .action { grid-area: action; }
+  section { grid-template-columns: 28% 1fr; }
+}
+
+@media (max-width: 719px) {
+  :root { --edge: 5vw; }
+  header { padding-block: 38px; }
+  h1 { font-size: clamp(30px, 8.5vw, 42px); }
+  header p { font-size: 15px; letter-spacing: 0; margin-top: 8px; }
+  .pages { display: none; }
+  a.grid {
+    grid-template-columns: 25px 1fr auto;
+    grid-template-areas: "num industry industry" ". style style" ". site site" ". action colors";
+    gap: 4px 10px;
+  }
+  .number { font-size: 15px; line-height: 1.8; }
+  .industry { text-wrap: pretty; }
+  .site { margin-block: 8px 14px; }
+  .site strong { font-size: 16px; }
+  .description { margin-top: 2px; }
+  .action { justify-self: start; font-size: 15px; gap: 8px; }
+  section { display: block; padding-block: 36px; }
+  h2 { font-size: 22px; margin-bottom: 12px; }
+  footer { padding-block: 20px; }
+}
