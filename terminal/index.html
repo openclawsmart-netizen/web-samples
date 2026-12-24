@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; img-src data:; form-action 'none'; base-uri 'none'">
+  <title>守序資訊工作室｜讓系統照規矩跑</title>
+  <meta name="description" content="守序資訊工作室為小型團隊整理系統巡檢、備份與復原演練、自動化腳本及資安基礎檢視。此為網站範例作品，內容皆為虛構。">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&amp;family=Noto+Sans+TC:wght@400&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <svg width="48" height="12" viewBox="0 0 48 12" aria-hidden="true">
+        <circle cx="6" cy="6" r="5" fill="#FFB000"/>
+        <circle cx="24" cy="6" r="5" fill="#D8B45A"/>
+        <circle cx="42" cy="6" r="5" fill="#5A4A1A"/>
+      </svg>
+      <h1>守序資訊工作室</h1>
+      <p class="motto">讓系統照規矩跑</p>
+      <p class="host">shouxu@ops:~$</p>
+    </header>
+    <div class="bar">
+      <div role="tablist" aria-label="工作室資訊">
+        <button type="button" role="tab" id="intro-tab" aria-controls="intro" aria-selected="true">簡介</button>
+        <button type="button" role="tab" id="services-tab" aria-controls="services" aria-selected="false" tabindex="-1">服務</button>
+        <button type="button" role="tab" id="process-tab" aria-controls="process" aria-selected="false" tabindex="-1">流程</button>
+        <button type="button" role="tab" id="contact-tab" aria-controls="contact" aria-selected="false" tabindex="-1">聯絡</button>
+      </div>
+      <span class="keys">[左右鍵切換頁籤]</span>
+    </div>
+
+    <section role="tabpanel" id="intro" aria-labelledby="intro-tab" tabindex="0">
+      <div class="copy">
+        <p class="path" aria-hidden="true">~/shouxu/intro.txt</p>
+        <h2>系統維運與自動化</h2>
+        <p>每天早上，誰先確認昨晚的備份有沒有成功？守序資訊工作室陪小型團隊整理主機、排程與備份，讓值班的人有一份看得懂的交接紀錄。</p>
+        <p>我們從你最常手動處理的一件事開始。把重複的步驟寫成腳本，再和接手的人走一次，連出錯時該怎麼復原也一起寫下來。</p>
+      </div>
+      <pre class="rack" role="img" aria-label="以等寬字元排列的三層伺服器機櫃">
+      +--------------------------+
+     /                          /|
+    /      <span>////////////////</span>    / |
+   /                          /  |
+  +--------------------------+   |
+  | <span>o o</span>   [==========]   <span>:::</span> |  /|
+  |                          | / |
+  +--------------------------+/  |
+  | <span>o o</span>   [==========]   <span>:::</span> |  /|
+  |                          | / |
+  +--------------------------+/  |
+  | <span>o o</span>   [==========]   <span>:::</span> |  /
+  |                          | /
+  +--------------------------+/</pre>
+    </section>
+
+    <section role="tabpanel" id="services" aria-labelledby="services-tab" tabindex="0" hidden>
+      <p class="path" aria-hidden="true">~/shouxu/services.txt</p>
+      <h2>服務項目</h2>
+      <ul>
+        <li><span>系統巡檢</span>核對主機空間、排程紀錄與告警，標出需要追蹤的項目。</li>
+        <li><span>備份與復原演練</span>在測試環境還原一份備份，記下步驟與耗時。</li>
+        <li><span>自動化腳本</span>把定期匯出報表、整理檔案等例行工作寫成可重複使用的腳本。</li>
+        <li><span>資安基礎檢視</span>一起核對帳號權限、更新紀錄與離職交接清單。</li>
+      </ul>
+    </section>
+    <section role="tabpanel" id="process" aria-labelledby="process-tab" tabindex="0" hidden>
+      <p class="path" aria-hidden="true">~/shouxu/process.txt</p>
+      <h2>合作流程</h2>
+      <ol>
+        <li><span>[1] 釐清需求</span>從最近一次遇到的問題談起，確認涉及哪些人和系統。</li>
+        <li><span>[2] 整理現況</span>列出現有工具、操作順序和不能中斷的服務。</li>
+        <li><span>[3] 試跑與調整</span>用測試資料走一遍，對照預期結果，修正不順手的地方。</li>
+        <li><span>[4] 文件交接</span>由接手人員照著操作手冊實作，補齊遺漏的步驟。</li>
+      </ol>
+    </section>
+    <section role="tabpanel" id="contact" aria-labelledby="contact-tab" tabindex="0" hidden>
+      <p class="path" aria-hidden="true">~/shouxu/contact.txt</p>
+      <h2>聯絡工作室</h2>
+      <div class="contact-grid">
+        <dl>
+          <div><dt>電話</dt><dd><a href="tel:0000000000">0000-000-000</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:ops@shouxu.example">ops@shouxu.example</a></dd></div>
+          <div><dt>地址</dt><dd>序川市北辰區循環路 16 號 3 樓</dd></div>
+        </dl>
+        <form method="dialog" autocomplete="off" aria-label="聯絡表單">
+          <label>姓名<input type="text" autocomplete="off"></label>
+          <label>需求說明<textarea rows="3" spellcheck="false"></textarea></label>
+          <button type="button" popovertarget="notice">送出</button>
+          <p id="notice" popover role="status">此為範例，不會送出</p>
+        </form>
+      </div>
+    </section>
+
+    <form id="shell" autocomplete="off" aria-label="模擬終端機">
+      <div class="guide">
+        <label for="command">指令列</label>
+        <p id="hint">輸入 <code>help</code> 查看指令，按 <code>Enter</code> 執行。</p>
+      </div>
+      <pre id="output" role="log" aria-label="指令輸出" aria-live="polite"></pre>
+      <div class="entry">
+        <div class="field">
+          <input id="command" type="text" aria-label="指令列" aria-describedby="hint" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+          <span class="prompt" aria-hidden="true">$<span class="cursor"></span></span>
+        </div>
+        <button type="submit">執行</button>
+      </div>
+    </form>
+  </main>
+  <footer><p>此為網站範例作品，內容皆為虛構</p><span>UTF-8</span></footer>
+</body>
+</html>
