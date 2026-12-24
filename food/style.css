@@ -1,0 +1,244 @@
+:root {
+  --paper: #fff4d6;
+  --ink: #231f1c;
+  --red: #c8321f;
+  --green: #5e7f3b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+}
+h1, h2, h3, ul, p { margin: 0; }
+ul { list-style: none; padding: 0; }
+h1, h2, h3, strong, .brand, .phone, .cta, .call, .hours p, svg text { font-weight: 900; }
+h2 { font-size: clamp(32px, 3.4vw, 50px); line-height: 1.25; letter-spacing: .04em; }
+h3 { font-size: clamp(22px, 2vw, 30px); line-height: 1.35; }
+a { display: inline-flex; align-items: center; min-height: 46px; color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
+svg { display: block; }
+.wrap { width: min(88%, 1180px); margin-inline: auto; }
+section { scroll-margin-top: 20px; }
+
+/* 店招 */
+header, .brand, nav, .status, .today, .today ul, .today li, .menu-title, .hours .wrap {
+  display: flex;
+  align-items: center;
+}
+header {
+  min-height: 94px;
+  justify-content: space-between;
+  border-bottom: 2px solid;
+}
+.brand { gap: 12px; font-size: clamp(24px, 2.15vw, 34px); letter-spacing: .035em; }
+.brand svg, .today svg { color: var(--red); }
+nav { gap: clamp(22px, 3.1vw, 48px); }
+nav a { font-size: 17px; }
+nav a:hover, address a:hover { color: var(--red); text-decoration: underline 2px; text-underline-offset: 6px; }
+.phone, .cta, .call {
+  justify-content: center;
+  gap: 10px;
+  color: var(--paper);
+  background: var(--red);
+  border-radius: 6px;
+  padding: 8px 20px;
+}
+.phone:hover, .cta:hover, .call:hover { background: var(--ink); }
+.toggle, .call { display: none; }
+
+/* 紙本海報 */
+.hero {
+  display: grid;
+  grid-template-columns: 46% 54%;
+  align-items: center;
+  padding-block: 20px 24px;
+}
+.intro { padding-left: 3%; }
+.status { gap: 17px; font-size: clamp(16px, 1.45vw, 20px); }
+.status strong { display: flex; align-items: center; gap: 9px; }
+.status strong::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--green);
+}
+.status span { border-right: 1px solid; padding-right: 17px; line-height: 1.1; }
+h1 {
+  font-size: clamp(52px, 6.65vw, 92px);
+  letter-spacing: .025em;
+  line-height: 1.19;
+  transform: rotate(-2deg);
+  margin-block: 23px 38px;
+}
+h1 em { font-style: normal; color: var(--red); }
+.cta {
+  gap: 32px;
+  min-height: 58px;
+  padding-inline: 30px;
+  font-size: 21px;
+  letter-spacing: .08em;
+  box-shadow: 4px 4px var(--ink);
+  border: 2px solid var(--ink);
+}
+.cta:active { transform: translate(3px, 3px); box-shadow: none; }
+.bowl, .map { width: 100%; height: auto; }
+
+/* 今日推薦與菜單 */
+.today {
+  border-block: 5px double var(--red);
+  gap: 4%;
+  padding: 24px 1%;
+}
+.today h2 {
+  font-size: clamp(22px, 2vw, 32px);
+  padding: 9px 18px;
+  color: var(--paper);
+  background: var(--red);
+  transform: rotate(-2deg);
+}
+.today ul { flex: 1; justify-content: space-between; }
+.today li, .columns li {
+  font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  font-weight: 700;
+  font-size: clamp(18px, 1.6vw, 23px);
+}
+.today li { gap: 10px; }
+.today svg { width: 44px; height: 44px; }
+.today span, .columns span { color: var(--red); }
+.menu, .location { padding-block: clamp(60px, 6vw, 90px); }
+.menu-title {
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 3px solid var(--ink);
+}
+.menu-title p { letter-spacing: .08em; }
+.columns {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 9%;
+  padding-top: 34px;
+}
+.columns h3 { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; color: var(--red); }
+.columns h3::before { content: ""; width: 8px; height: 1em; transform: skew(-12deg); background: currentColor; }
+.columns ul + h3 { margin-top: 24px; }
+.columns li { display: flex; align-items: baseline; gap: 12px; padding-block: 10px; }
+.columns li::after { content: ""; flex: 1; border-bottom: 2px dotted var(--ink); }
+.columns span { order: 1; font-variant-numeric: tabular-nums; }
+
+/* 營業時間與位置 */
+.hours { background: var(--red); color: var(--paper); padding-block: 42px; }
+.hours .wrap { justify-content: space-between; }
+.hours h2 { font-size: clamp(26px, 2.8vw, 42px); }
+.hours p { font-size: clamp(52px, 6.4vw, 88px); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.hours p span { margin-inline: .16em; }
+.hours strong {
+  font-size: clamp(19px, 1.7vw, 26px);
+  padding: 4px 16px;
+  border: 2px solid;
+  transform: rotate(-2deg);
+}
+.location { display: grid; grid-template-columns: 42% 50%; gap: 8%; align-items: center; }
+address { margin-block: 20px 10px; font-style: normal; font-size: clamp(17px, 1.55vw, 21px); }
+address strong { margin-right: 18px; color: var(--red); }
+.location div > p { max-width: 25em; text-wrap: balance; }
+footer {
+  width: min(88%, 1180px);
+  margin-inline: auto;
+  border-top: 2px solid;
+  padding-block: 24px;
+  text-align: center;
+  font-size: 14px;
+}
+footer span { display: inline-block; }
+
+@media (max-width: 1020px) {
+  .wrap, footer { width: 92%; }
+  header { min-height: 82px; }
+  .brand { gap: 6px; font-size: 21px; }
+  .brand svg { width: 38px; }
+  nav { gap: 18px; }
+  nav a, .phone { font-size: 15px; }
+  .phone { padding-inline: 12px; gap: 6px; }
+  .intro { padding-left: 0; }
+  .status { font-size: 15px; gap: 10px; }
+  .status span { padding-right: 10px; }
+  h1 { margin-block: 18px 28px; font-size: 7.2vw; }
+  .cta { min-height: 48px; padding-inline: 22px; font-size: 18px; gap: 20px; }
+  .today { gap: 2.5%; padding: 20px 0; }
+  .today h2 { padding: 8px 10px; font-size: 19px; }
+  .today li { font-size: 15px; gap: 5px; }
+  .today svg { width: 32px; height: 32px; }
+  .columns { gap: 7%; }
+  .location { grid-template-columns: 45% 51%; gap: 4%; }
+}
+@media (max-width: 719px) {
+  :root { --call-height: calc(58px + env(safe-area-inset-bottom, 0px)); }
+  body { padding-bottom: var(--call-height); }
+  .wrap, footer { width: auto; margin-inline: 20px; }
+  header { display: grid; grid-template-columns: 1fr auto; min-height: 70px; }
+  .brand { min-height: 68px; font-size: 22px; }
+  .toggle {
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    gap: 5px;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+  }
+  .toggle::before, .toggle span, .toggle::after {
+    content: "";
+    width: 24px;
+    height: 2px;
+    background: currentColor;
+  }
+  .toggle[aria-expanded=true]::before { transform: translateY(7px) rotate(45deg); }
+  .toggle[aria-expanded=true]::after { transform: translateY(-7px) rotate(-45deg); }
+  .toggle[aria-expanded=true] span { visibility: hidden; }
+  .phone, nav { display: none; }
+  .toggle[aria-expanded=true] + nav { display: grid; grid-column: 1 / -1; gap: 0; padding-bottom: 12px; }
+  nav a { justify-content: center; font-size: 16px; }
+  .hero, .columns, .location { grid-template-columns: 1fr; }
+  .hero { padding-block: 22px 6px; gap: 6px; }
+  .status { font-size: 14px; }
+  .status strong { gap: 6px; }
+  .status strong::before { width: 10px; height: 10px; }
+  h1 { font-size: clamp(43px, 13vw, 68px); margin-block: 14px 23px; }
+  .bowl { width: 91%; max-width: 440px; justify-self: center; }
+  .today { display: block; padding-block: 12px; }
+  .today h2 { width: fit-content; padding: 5px 12px; }
+  .today ul { margin-top: 10px; }
+  .today li { flex-direction: column; gap: 3px; font-size: clamp(14px, 3.8vw, 18px); }
+  .today svg { width: 36px; height: 36px; }
+  .menu, .location { padding-block: 44px; }
+  .menu-title { padding-bottom: 12px; }
+  .menu-title p { font-size: 14px; }
+  .columns { gap: 24px; padding-top: 24px; }
+  .columns h3 { margin-bottom: 8px; }
+  .columns li { padding-block: 7px; }
+  .hours { padding-block: 28px; }
+  .hours .wrap { display: grid; grid-template-columns: 1fr auto; row-gap: 14px; }
+  .hours strong { grid-area: 1 / 2; font-size: 16px; padding: 2px 10px; }
+  .hours p { grid-column: 1 / -1; font-size: clamp(38px, 12.2vw, 64px); }
+  .location { gap: 24px; }
+  .call {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 2;
+    display: flex;
+    height: var(--call-height);
+    padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+    border-radius: 0;
+    font-size: 19px;
+    letter-spacing: .06em;
+  }
+  .call:focus-visible { outline-color: var(--paper); outline-offset: -5px; }
+}
